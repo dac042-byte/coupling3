@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+/* Light theme (pinkish) */
+:root[data-theme='light'] {
+  --background: #fff5f9;
+  --foreground: #2d1b2e;
+  --primary: #e91e63;
+  --primary-light: #f48fb1;
+  --primary-dark: #c2185b;
+  --secondary: #ff4081;
+  --accent: #ffc1e3;
+  --card-bg: #ffffff;
+  --card-border: #ffc1e3;
+  --input-bg: #ffffff;
+  --input-border: #f48fb1;
+  --text-muted: #6d4c70;
+}
+
+/* Dark theme (purplish) */
+:root[data-theme='dark'] {
+  --background: #1a0d1f;
+  --foreground: #f0e6f6;
+  --primary: #9c27b0;
+  --primary-light: #ba68c8;
+  --primary-dark: #7b1fa2;
+  --secondary: #ce93d8;
+  --accent: #4a1a5c;
+  --card-bg: #2d1b3d;
+  --card-border: #4a1a5c;
+  --input-bg: #2d1b3d;
+  --input-border: #6a3d7a;
+  --text-muted: #b39dbd;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-light: var(--primary-light);
+  --color-primary-dark: var(--primary-dark);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-card-bg: var(--card-bg);
+  --color-card-border: var(--card-border);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Smooth transitions for theme changes */
+* {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}

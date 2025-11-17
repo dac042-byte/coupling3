@@ -1,0 +1,82 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model User {
+  id                String    @id @default(uuid())
+  email             String    @unique
+  password          String
+  name              String
+  country           String
+  university        String
+  userType          String    // "technical" or "non-technical"
+  bio               String?
+
+  // For non-technical users
+  projectIdea       String?
+  projectTimeline   String?
+  equityOffering    String?
+  willingToPay      Boolean?
+
+  // For technical users
+  skills            String?   // JSON string array
+  previousProjects  String?   // JSON string array of projects
+  rating            Float?    @default(0)
+
+  createdAt         DateTime  @default(now())
+  updatedAt         DateTime  @updatedAt
+
+  // Relationships
+  sentMatches       Match[]   @relation("SentMatches")
+  receivedMatches   Match[]   @relation("ReceivedMatches")
+  sentMessages      Message[] @relation("SentMessages")
+  receivedMessages  Message[] @relation("ReceivedMessages")
+  swipes            Swipe[]
+}
+
+model Match {
+  id              String    @id @default(uuid())
+  user1Id         String
+  user2Id         String
+  createdAt       DateTime  @default(now())
+
+  user1           User      @relation("SentMatches", fields: [user1Id], references: [id], onDelete: Cascade)
+  user2           User      @relation("ReceivedMatches", fields: [user2Id], references: [id], onDelete: Cascade)
+  messages        Message[]
+
+  @@unique([user1Id, user2Id])
+}
+
+model Swipe {
+  id          String    @id @default(uuid())
+  swiperId    String
+  swipedId    String
+  direction   String    // "left" or "right"
+  createdAt   DateTime  @default(now())
+
+  swiper      User      @relation(fields: [swiperId], references: [id], onDelete: Cascade)
+
+  @@unique([swiperId, swipedId])
+}
+
+model Message {
+  id          String    @id @default(uuid())
+  matchId     String
+  senderId    String
+  receiverId  String
+  content     String
+  createdAt   DateTime  @default(now())
+  read        Boolean   @default(false)
+
+  match       Match     @relation(fields: [matchId], references: [id], onDelete: Cascade)
+  sender      User      @relation("SentMessages", fields: [senderId], references: [id], onDelete: Cascade)
+  receiver    User      @relation("ReceivedMessages", fields: [receiverId], references: [id], onDelete: Cascade)
+}
