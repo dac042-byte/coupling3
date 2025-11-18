@@ -47,7 +47,12 @@ npm install
 npm run seed
 ```
 
-This will create 12 realistic placeholder users (6 technical, 6 non-technical) with the password `password123`.
+This will create 20 realistic placeholder users (10 technical, 10 non-technical) with the password `password123`.
+
+**To reset the database and re-seed:**
+```bash
+npm run seed:clean
+```
 
 ### Running the Application
 
@@ -96,6 +101,9 @@ coupling3/
 │   ├── signin/           # Sign in page
 │   ├── signup/           # Sign up page
 │   └── page.tsx          # Landing page
+├── data/
+│   ├── users.json        # Seed data for users (editable!)
+│   └── README.md         # Data structure documentation
 ├── lib/
 │   ├── auth.ts           # Authentication utilities
 │   ├── db.ts             # Database initialization
@@ -103,7 +111,8 @@ coupling3/
 │   ├── messages.ts       # Message handling
 │   └── users.ts          # User management
 ├── scripts/
-│   └── seed.ts           # Database seeding script
+│   ├── seed.js           # Database seeding script (JavaScript)
+│   └── seed.ts           # Database seeding script (TypeScript - legacy)
 └── coupling.db           # SQLite database (created on first run)
 ```
 
@@ -152,6 +161,47 @@ The app features two beautiful themes:
 - **Light Mode (Pinkish)**: Soft pinks and light backgrounds
 
 Toggle between themes using the button in the top right corner.
+
+## Customizing Seed Data
+
+The seed data is stored in `data/users.json` and is fully customizable!
+
+### Adding More Users
+
+1. Open `data/users.json`
+2. Add new user objects to either the `technical` or `nonTechnical` array
+3. Run `npm run seed:clean` to reset the database
+
+**Example Technical User:**
+```json
+{
+  "name": "Your Name",
+  "email": "you@university.edu",
+  "country": "Your Country",
+  "university": "Your University",
+  "bio": "Your bio...",
+  "skills": ["Skill 1", "Skill 2"],
+  "previousProjects": ["Project 1", "Project 2"],
+  "rating": 4.5
+}
+```
+
+**Example Non-Technical User:**
+```json
+{
+  "name": "Your Name",
+  "email": "you@university.edu",
+  "country": "Your Country",
+  "university": "Your University",
+  "bio": "Your bio...",
+  "projectIdea": "Your project idea...",
+  "projectTimeline": "3-4 months",
+  "equityOffering": "15%",
+  "willingToPay": true
+}
+```
+
+See `data/README.md` for detailed documentation on the data format.
 
 ## API Endpoints
 

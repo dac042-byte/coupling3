@@ -1,0 +1,256 @@
+{
+  "technical": [
+    {
+      "name": "Alex Chen",
+      "email": "alex.chen@stanford.edu",
+      "country": "United States",
+      "university": "Stanford University",
+      "bio": "Full-stack developer passionate about building scalable web applications. Love working with React and Node.js.",
+      "skills": ["React", "Node.js", "TypeScript", "MongoDB", "AWS"],
+      "previousProjects": [
+        "Built a social media analytics dashboard for local businesses",
+        "Developed an AI-powered study planner app with 10k+ users",
+        "Created a real-time collaboration tool for remote teams"
+      ],
+      "rating": 4.8
+    },
+    {
+      "name": "Sarah Martinez",
+      "email": "sarah.m@mit.edu",
+      "country": "United States",
+      "university": "MIT",
+      "bio": "Machine learning enthusiast and data science nerd. Always looking for interesting problems to solve with AI.",
+      "skills": ["Python", "TensorFlow", "PyTorch", "Data Analysis", "ML Ops"],
+      "previousProjects": [
+        "Developed predictive models for healthcare diagnostics",
+        "Built a recommendation system for e-learning platform",
+        "Created an NLP chatbot for customer support"
+      ],
+      "rating": 4.9
+    },
+    {
+      "name": "David Kim",
+      "email": "dkim@berkeley.edu",
+      "country": "United States",
+      "university": "UC Berkeley",
+      "bio": "Mobile developer specializing in iOS and cross-platform development. UI/UX design is my passion.",
+      "skills": ["Swift", "React Native", "Flutter", "UI/UX Design", "Firebase"],
+      "previousProjects": [
+        "Published 3 apps on the App Store with 50k+ downloads",
+        "Developed a fitness tracking app with gamification features",
+        "Built a language learning mobile platform"
+      ],
+      "rating": 4.7
+    },
+    {
+      "name": "Emily Johnson",
+      "email": "emily.j@harvard.edu",
+      "country": "United States",
+      "university": "Harvard University",
+      "bio": "Backend engineer who loves designing robust APIs and database architectures. Security-first mindset.",
+      "skills": ["Java", "Spring Boot", "PostgreSQL", "Docker", "Kubernetes"],
+      "previousProjects": [
+        "Architected microservices for fintech startup",
+        "Built a secure payment processing system",
+        "Developed an enterprise resource planning platform"
+      ],
+      "rating": 4.6
+    },
+    {
+      "name": "Marcus Thompson",
+      "email": "mthompson@gatech.edu",
+      "country": "United States",
+      "university": "Georgia Institute of Technology",
+      "bio": "DevOps engineer and cloud infrastructure specialist. I make deployments smooth and systems reliable.",
+      "skills": ["AWS", "Terraform", "CI/CD", "Linux", "Python"],
+      "previousProjects": [
+        "Set up automated deployment pipelines for SaaS products",
+        "Reduced infrastructure costs by 40% through optimization",
+        "Built monitoring and alerting systems for production apps"
+      ],
+      "rating": 4.5
+    },
+    {
+      "name": "Priya Patel",
+      "email": "priya.p@columbia.edu",
+      "country": "United States",
+      "university": "Columbia University",
+      "bio": "Frontend developer with a keen eye for animations and interactions. I bring designs to life.",
+      "skills": ["React", "Vue.js", "CSS", "Three.js", "Animation"],
+      "previousProjects": [
+        "Created an interactive portfolio website for a design agency",
+        "Built a web-based 3D product configurator",
+        "Developed an animated storytelling platform"
+      ],
+      "rating": 4.8
+    },
+    {
+      "name": "Kevin Wu",
+      "email": "kwu@cmu.edu",
+      "country": "United States",
+      "university": "Carnegie Mellon University",
+      "bio": "Computer vision and AI specialist. Building the future of autonomous systems.",
+      "skills": ["Python", "OpenCV", "Deep Learning", "ROS", "C++"],
+      "previousProjects": [
+        "Developed object detection system for autonomous vehicles",
+        "Built facial recognition security system",
+        "Created AR filters for social media app"
+      ],
+      "rating": 4.7
+    },
+    {
+      "name": "Nina Patel",
+      "email": "npatel@nyu.edu",
+      "country": "United States",
+      "university": "New York University",
+      "bio": "Blockchain developer and crypto enthusiast. Decentralizing everything, one smart contract at a time.",
+      "skills": ["Solidity", "Web3", "Ethereum", "JavaScript", "Rust"],
+      "previousProjects": [
+        "Built a decentralized voting platform",
+        "Created NFT marketplace with 1000+ users",
+        "Developed DeFi lending protocol"
+      ],
+      "rating": 4.6
+    },
+    {
+      "name": "Jordan Lee",
+      "email": "jlee@ucla.edu",
+      "country": "United States",
+      "university": "UCLA",
+      "bio": "Game developer and 3D graphics programmer. Making immersive experiences that people love.",
+      "skills": ["Unity", "Unreal Engine", "C#", "3D Modeling", "Shader Programming"],
+      "previousProjects": [
+        "Published indie game on Steam with 50k+ downloads",
+        "Created VR training simulator for medical students",
+        "Built multiplayer racing game"
+      ],
+      "rating": 4.8
+    },
+    {
+      "name": "Olivia Chen",
+      "email": "ochen@brown.edu",
+      "country": "United States",
+      "university": "Brown University",
+      "bio": "Cybersecurity expert and ethical hacker. Protecting systems and teaching others about security.",
+      "skills": ["Network Security", "Penetration Testing", "Python", "Linux", "Cryptography"],
+      "previousProjects": [
+        "Found and reported critical vulnerabilities in major platforms",
+        "Built security awareness training platform",
+        "Developed automated security testing tools"
+      ],
+      "rating": 4.9
+    }
+  ],
+  "nonTechnical": [
+    {
+      "name": "Jessica Lee",
+      "email": "jessica.lee@yale.edu",
+      "country": "United States",
+      "university": "Yale University",
+      "bio": "Economics major with a passion for solving real-world problems through technology. I have great ideas but need technical help!",
+      "projectIdea": "A platform that connects college students with local volunteer opportunities, featuring a reward system and social impact tracking. Think Tinder meets volunteering with gamification.",
+      "projectTimeline": "4-5 months",
+      "equityOffering": "15-20%",
+      "willingToPay": false
+    },
+    {
+      "name": "Michael Rodriguez",
+      "email": "mrod@upenn.edu",
+      "country": "United States",
+      "university": "University of Pennsylvania",
+      "bio": "Pre-med student who sees inefficiencies in healthcare communication. Want to build something that helps people.",
+      "projectIdea": "Mobile app that helps patients track medications, get reminders, and communicate with doctors. Includes medication interaction warnings and health tips based on conditions.",
+      "projectTimeline": "3-4 months",
+      "equityOffering": "20%",
+      "willingToPay": true
+    },
+    {
+      "name": "Amanda Foster",
+      "email": "afoster@northwestern.edu",
+      "country": "United States",
+      "university": "Northwestern University",
+      "bio": "Marketing major who understands student needs. I have validated my idea through surveys with 500+ students.",
+      "projectIdea": "A marketplace for students to buy and sell used textbooks, rent items, and find subleases. Includes verified user system and integrated payment processing.",
+      "projectTimeline": "5-6 months",
+      "equityOffering": "10-15%",
+      "willingToPay": false
+    },
+    {
+      "name": "Ryan Cooper",
+      "email": "rcooper@duke.edu",
+      "country": "United States",
+      "university": "Duke University",
+      "bio": "Business student passionate about sustainability. Looking to make eco-friendly choices easier for everyone.",
+      "projectIdea": "App that gamifies sustainable living - track carbon footprint, get rewards for eco-friendly choices, compete with friends. Partner with local green businesses for discounts.",
+      "projectTimeline": "4 months",
+      "equityOffering": "18%",
+      "willingToPay": true
+    },
+    {
+      "name": "Sophie Anderson",
+      "email": "sanderson@cornell.edu",
+      "country": "United States",
+      "university": "Cornell University",
+      "bio": "Psychology major interested in mental health technology. Want to create tools that actually help students.",
+      "projectIdea": "Mental wellness platform for college students with mood tracking, guided meditation, peer support groups, and crisis resources. Focus on accessibility and privacy.",
+      "projectTimeline": "6 months",
+      "equityOffering": "15%",
+      "willingToPay": false
+    },
+    {
+      "name": "James Wilson",
+      "email": "jwilson@uchicago.edu",
+      "country": "United States",
+      "university": "University of Chicago",
+      "bio": "Finance major who sees opportunities in making investing accessible to students. Have connections with potential investors.",
+      "projectIdea": "Investment education and micro-investing platform for college students. Features include fractional shares, educational content, virtual trading competitions, and budget planning tools.",
+      "projectTimeline": "5 months",
+      "equityOffering": "12%",
+      "willingToPay": true
+    },
+    {
+      "name": "Isabella Martinez",
+      "email": "imartinez@princeton.edu",
+      "country": "United States",
+      "university": "Princeton University",
+      "bio": "Sociology major passionate about education equity. Want to bridge the digital divide for underserved communities.",
+      "projectIdea": "Platform connecting students with free tutoring and mentorship from university students. Includes scheduling, video calls, resource sharing, and progress tracking for K-12 students.",
+      "projectTimeline": "4-5 months",
+      "equityOffering": "20%",
+      "willingToPay": false
+    },
+    {
+      "name": "Ethan Park",
+      "email": "epark@vanderbilt.edu",
+      "country": "United States",
+      "university": "Vanderbilt University",
+      "bio": "Music business major with industry connections. Want to democratize music distribution for independent artists.",
+      "projectIdea": "Music distribution and promotion platform for indie artists. Features include streaming analytics, playlist pitching automation, fan engagement tools, and royalty tracking.",
+      "projectTimeline": "5-6 months",
+      "equityOffering": "15%",
+      "willingToPay": true
+    },
+    {
+      "name": "Mia Thompson",
+      "email": "mthompson@dartmouth.edu",
+      "country": "United States",
+      "university": "Dartmouth College",
+      "bio": "Environmental studies major focused on climate action. Want to make sustainability accessible and fun.",
+      "projectIdea": "Community platform for organizing local environmental initiatives, sharing eco-friendly tips, tracking collective impact, and connecting with environmental organizations.",
+      "projectTimeline": "4 months",
+      "equityOffering": "10%",
+      "willingToPay": false
+    },
+    {
+      "name": "Lucas Kim",
+      "email": "lkim@rice.edu",
+      "country": "United States",
+      "university": "Rice University",
+      "bio": "Political science major interested in civic engagement. Want to increase youth voter participation.",
+      "projectIdea": "Civic engagement app that simplifies voter registration, provides unbiased candidate information, sends election reminders, and connects users with local political events and volunteer opportunities.",
+      "projectTimeline": "3-4 months",
+      "equityOffering": "12%",
+      "willingToPay": true
+    }
+  ]
+}
